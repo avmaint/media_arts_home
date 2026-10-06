@@ -479,7 +479,7 @@
 <!-- ============ SECTION 6 ============ -->
 <section id="groups-def">
   <div class="sec-head"><span class="sec-num">06</span><h2>Selections &amp; groups</h2></div>
-  <p class="sec-sub">How to reach the sub-cells by hand, and the standing group layout (30–64) built by the <code>build_tornado_groups</code> macro in the <code>grandma3_utilities</code> repo.</p>
+  <p class="sec-sub">How to reach the sub-cells by hand, and the standing group layout (300–340) built by the <code>build_tornado_groups</code> macro in the <code>grandma3_utilities</code> repo.</p>
 
   <div class="subcard">
     <h6>Sub-cell addressing (per fixture <code>30X</code>, X = 1–5 → 301–305)</h6>
@@ -499,24 +499,24 @@
     </ul>
   </div>
 
-  <h3>Standing groups — 30 to 70</h3>
-  <p class="muted">The macro deletes 30–70 and rebuilds, so it is safe to re-run. Grid groups keep their arrangement, so a MAtricks phaser recalled through them runs along the intended axis.</p>
+  <h3>Standing groups — 300 to 340</h3>
+  <p class="muted">The macro deletes the legacy 30–70 range and 300–340, then rebuilds, so it is safe to re-run. Group numbers mirror the fixture IDs — 301–305 are the five fixtures. Grid groups keep their arrangement, so a MAtricks phaser recalled through them runs along the intended axis.</p>
   <table class="maptable">
     <thead><tr><th>Grp</th><th>Name</th><th>Contents</th></tr></thead>
     <tbody>
-      <tr><td class="ch">30</td><td class="fn">Tornado ALL</td><td class="grp g-dim">all 5, everything</td></tr>
-      <tr><td class="ch">31–35</td><td class="fn">Tornado 301–305</td><td class="grp g-dim">each whole fixture</td></tr>
-      <tr><td class="ch">36</td><td class="fn">Beams ALL <small>5×5 grid</small></td><td class="grp g-col">25 beams · X=head, Y=fixture</td></tr>
-      <tr><td class="ch">37–41</td><td class="fn">301–305 Beams</td><td class="grp g-col">the 5 beams of each fixture</td></tr>
-      <tr><td class="ch">42</td><td class="fn">Rings ALL</td><td class="grp g-col">all 200 ring pixels (flat)</td></tr>
-      <tr><td class="ch">43–47</td><td class="fn">301–305 Rings</td><td class="grp g-col">the 40 ring pixels of each fixture</td></tr>
-      <tr><td class="ch">48</td><td class="fn">Rings Grid 8×25</td><td class="grp g-col">all rings · X=ring pos, Y=head across rig</td></tr>
-      <tr><td class="ch">49–53</td><td class="fn">301–305 Grid <small>8×5</small></td><td class="grp g-col">each fixture's rings as a grid</td></tr>
-      <tr><td class="ch">54–58</td><td class="fn">Head1–5 Beams</td><td class="grp g-col">one head's beam across all 5 bars</td></tr>
-      <tr><td class="ch">59–63</td><td class="fn">Head1–5 ALL</td><td class="grp g-col">one head's beam + ring, all 5 bars</td></tr>
-      <tr><td class="ch">64</td><td class="fn">Rings Grid 40×5</td><td class="grp g-col">each bar a 40-px strip · Y=fixture</td></tr>
-      <tr><td class="ch">65</td><td class="fn">Heads ALL <small>5×5 grid</small></td><td class="grp g-pos">25 heads (pan/tilt) · X=head, Y=fixture</td></tr>
-      <tr><td class="ch">66–70</td><td class="fn">301–305 Heads</td><td class="grp g-pos">each bar's 5 heads, for pan/tilt fans</td></tr>
+      <tr><td class="ch">300</td><td class="fn">Tornado ALL</td><td class="grp g-dim">all 5, everything</td></tr>
+      <tr><td class="ch">301–305</td><td class="fn">Tornado 301–305</td><td class="grp g-dim">each whole fixture</td></tr>
+      <tr><td class="ch">306</td><td class="fn">Beams ALL <small>5×5 grid</small></td><td class="grp g-col">25 beams · X=head, Y=fixture</td></tr>
+      <tr><td class="ch">307–311</td><td class="fn">301–305 Beams</td><td class="grp g-col">the 5 beams of each fixture</td></tr>
+      <tr><td class="ch">312</td><td class="fn">Rings ALL</td><td class="grp g-col">all 200 ring pixels (flat)</td></tr>
+      <tr><td class="ch">313–317</td><td class="fn">301–305 Rings</td><td class="grp g-col">the 40 ring pixels of each fixture</td></tr>
+      <tr><td class="ch">318</td><td class="fn">Rings Grid 8×25</td><td class="grp g-col">all rings · X=ring pos, Y=head across rig</td></tr>
+      <tr><td class="ch">319–323</td><td class="fn">301–305 Grid <small>8×5</small></td><td class="grp g-col">each fixture's rings as a grid</td></tr>
+      <tr><td class="ch">324–328</td><td class="fn">Head1–5 Beams</td><td class="grp g-col">one head's beam across all 5 bars</td></tr>
+      <tr><td class="ch">329–333</td><td class="fn">Head1–5 ALL</td><td class="grp g-col">one head's beam + ring, all 5 bars</td></tr>
+      <tr><td class="ch">334</td><td class="fn">Rings Grid 40×5</td><td class="grp g-col">each bar a 40-px strip · Y=fixture</td></tr>
+      <tr><td class="ch">335</td><td class="fn">Heads ALL <small>5×5 grid</small></td><td class="grp g-pos">25 heads (pan/tilt) · X=head, Y=fixture</td></tr>
+      <tr><td class="ch">336–340</td><td class="fn">301–305 Heads</td><td class="grp g-pos">each bar's 5 heads, for pan/tilt fans</td></tr>
     </tbody>
   </table>
   <p class="muted" style="font-size:12.5px">Source macro and full command listing: <code>grandma3_utilities/macros/build_tornado_groups.xml</code>; movement/colour command blocks in <code>grandma3_utilities/snippets/movement_examples.md</code>. Head = <code>.2.H</code> (pan/tilt); beam = <code>.9</code>; ring pixels = <code>.1–.8</code>.</p>
