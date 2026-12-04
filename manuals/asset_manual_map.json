@@ -53,6 +53,9 @@
     "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
     "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
   ],
+  "2404-1800A": [
+    "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+  ],
   "2404-1801": [
     "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
   ],
@@ -151,12 +154,106 @@
     "audio/Dante-and-Allen-Heath.pdf",
     "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
   ],
+  "2408-2700": [
+    "audio/q_dn_core_nano_8flex_usermanual.pdf",
+    "audio/q_dn_core_8flex_specs.pdf"
+  ],
   "2410-1902": [
     "audio/DX-gigaACE-white-paper-1.pdf"
   ],
   "2507-0700": [
     "Video_Recording/Videohub12GInstallation.pdf",
     "Video_Recording/VideohubEthernetProtocol.pdf"
+  ],
+  "2507-0701": [
+    "audio/843161-sm.pdf"
+  ],
+  "2507-0702": [
+    "audio/843161-sm.pdf"
+  ],
+  "2507-0703": [
+    "audio/843161-sm.pdf"
+  ],
+  "2507-0704": [
+    "audio/843161-sm.pdf"
+  ],
+  "2507-0705": [
+    "audio/843161-sm.pdf"
+  ],
+  "2507-0706": [
+    "audio/843161-sm.pdf"
+  ],
+  "2507-0707": [
+    "audio/tds_amm108_LTR_enUS.pdf"
+  ],
+  "2507-0708": [
+    "audio/tds_amm108_LTR_enUS.pdf"
+  ],
+  "2509-1704": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2509-1705": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0401": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0402": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0403": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0405": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0406": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0407": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0408": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0409": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0410": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0411": [
+    "audio/KLANG-kontroller-Quick Start.pdf"
+  ],
+  "2510-0601": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0602": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0603": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0604": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0605": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0606": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0607": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0608": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0609": [
+    "audio/PSM1000-user-guide.pdf"
+  ],
+  "2510-0610": [
+    "audio/PSM1000-user-guide.pdf"
   ],
   "2601-2800": [
     "Video_Recording/ATEM_Constellation_Switchers_Manual.pdf"
@@ -303,6 +400,12 @@
     "lighting/NETRON_EP2_USER_GUIDE.pdf",
     "lighting/NETRON_EP2___INSTALLATION_GUIDE__07_18_2022_.pdf",
     "lighting/NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf"
+  ],
+  "2611-1601": [
+    "lighting/Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf"
+  ],
+  "2611-1602": [
+    "lighting/Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf"
   ],
   "2611-1700": [
     "lighting/Ketra_S38_Specification_Sheet.pdf",
@@ -538,6 +641,78 @@
   "2612-0302": [
     "lighting/Versa-Fan-Versa-Fan-DMX-Manual-2020.pdf"
   ],
+  "Amp1": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp2": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp3": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp4": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp5": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp6": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp7": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp8-Mon1-4": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "Amp9-Mon5-8": [
+    "audio/IG_PowerShareX.pdf",
+    "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+    "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+  ],
+  "EM180-1": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-2": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-3": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-4": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-5": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-6": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-7": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-8": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
+  "EM180-9": [
+    "audio/EdgeMax Service Manual REV 01.pdf"
+  ],
   "NAHU-B001": [
     "Network/HP_Aruba_DS_AP310Series.pdf"
   ],
@@ -583,6 +758,74 @@
   "NSCU-A005": [
     "Network/cisco-sg250.pdf"
   ],
+  "SM10-1": [
+    "audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+  ],
+  "SM10-2": [
+    "audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+  ],
+  "SM10-3": [
+    "audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+  ],
+  "SM10-4": [
+    "audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+  ],
+  "SM10-5": [
+    "audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+  ],
+  "SM10-6": [
+    "audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+  ],
+  "SM20-1": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SM20-2": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SM20-3": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SM20-4": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SM20-5": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SM20-6": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SM20-7": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SM20-8": [
+    "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+    "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+  ],
+  "SMS118-1": [
+    "audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+  ],
+  "SMS118-2": [
+    "audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+  ],
+  "SMS118-3": [
+    "audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+  ],
+  "SMS118-4": [
+    "audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+  ],
+  "SMS118-5": [
+    "audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+  ],
+  "SMS118-6": [
+    "audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+  ],
   "ZAAU-0005": [
     "audio/Crest Audio CKS Series Owner's Manual [Page 12]  ManualsLib.pdf"
   ],
@@ -611,20 +854,81 @@
     "audio/Yamaha_m7cl_frm_upgrade_en.pdf"
   ],
   "ZAMU-A001": [
+    "audio/ULX-D-user-guide.pdf",
     "audio/Shure-Update-Utility_guide_en-US.pdf",
     "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
   ],
+  "ZAMU-A002": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-A003": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-A006": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-A007": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
   "ZAMU-B001": [
+    "audio/ULX-D-user-guide.pdf",
     "audio/Shure-Update-Utility_guide_en-US.pdf",
     "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
   ],
   "ZAMU-B002": [
+    "audio/ULX-D-user-guide.pdf",
     "audio/Shure-Update-Utility_guide_en-US.pdf",
     "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
   ],
   "ZAMU-B003": [
+    "audio/ULX-D-user-guide.pdf",
     "audio/Shure-Update-Utility_guide_en-US.pdf",
     "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+  ],
+  "ZAMU-B004": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B005": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B006": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B007": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B008": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B009": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B010": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B011": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B012": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B013": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B014": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-B015": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-G001": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-G002": [
+    "audio/ULX-D-user-guide.pdf"
+  ],
+  "ZAMU-G003": [
+    "audio/ULX-D-user-guide.pdf"
   ],
   "ZAPU-0001": [
     "audio/Tascam_CD-01UPRO.pdf"
@@ -748,6 +1052,24 @@
     "lighting/ETC_colorsourceparguide.pdf",
     "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
     "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+  ],
+  "ZLLU-B012": [
+    "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+  ],
+  "ZLLU-B013": [
+    "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+  ],
+  "ZLLU-B014": [
+    "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+  ],
+  "ZLLU-B015": [
+    "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+  ],
+  "ZLLU-B016": [
+    "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+  ],
+  "ZLLU-B017": [
+    "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
   ],
   "ZLLU-B018": [
     "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"

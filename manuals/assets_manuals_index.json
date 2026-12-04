@@ -330,6 +330,26 @@
     ]
   },
   {
+    "asset_tag": "2404-1800A",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD II",
+    "type": "",
+    "description": "",
+    "building": "",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "path": "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "url": "/manuals/files/lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "2404-1801",
     "category": "Lighting",
     "manufacturer": "ETC",
@@ -905,6 +925,31 @@
     ]
   },
   {
+    "asset_tag": "2408-2700",
+    "category": "Audio",
+    "manufacturer": "QSC",
+    "model": "Core 8FLEX 128 channel core",
+    "type": "Processor",
+    "description": "Q-Sys Core",
+    "building": "B1",
+    "room": "130",
+    "location": "Rack",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "q_dn_core_nano_8flex_usermanual.pdf",
+        "path": "audio/q_dn_core_nano_8flex_usermanual.pdf",
+        "url": "/manuals/files/audio/q_dn_core_nano_8flex_usermanual.pdf"
+      },
+      {
+        "name": "q_dn_core_8flex_specs.pdf",
+        "path": "audio/q_dn_core_8flex_specs.pdf",
+        "url": "/manuals/files/audio/q_dn_core_8flex_specs.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "2410-1902",
     "category": "Audio",
     "manufacturer": "Allen&Heath",
@@ -946,6 +991,606 @@
         "name": "VideohubEthernetProtocol.pdf",
         "path": "Video_Recording/VideohubEthernetProtocol.pdf",
         "url": "/manuals/files/Video_Recording/VideohubEthernetProtocol.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0701",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM112",
+    "type": "Speaker",
+    "description": "12inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "843161-sm.pdf",
+        "path": "audio/843161-sm.pdf",
+        "url": "/manuals/files/audio/843161-sm.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0702",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM112",
+    "type": "Speaker",
+    "description": "12inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "843161-sm.pdf",
+        "path": "audio/843161-sm.pdf",
+        "url": "/manuals/files/audio/843161-sm.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0703",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM112",
+    "type": "Speaker",
+    "description": "12inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "843161-sm.pdf",
+        "path": "audio/843161-sm.pdf",
+        "url": "/manuals/files/audio/843161-sm.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0704",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM112",
+    "type": "Speaker",
+    "description": "12inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "843161-sm.pdf",
+        "path": "audio/843161-sm.pdf",
+        "url": "/manuals/files/audio/843161-sm.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0705",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM112",
+    "type": "Speaker",
+    "description": "12inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "843161-sm.pdf",
+        "path": "audio/843161-sm.pdf",
+        "url": "/manuals/files/audio/843161-sm.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0706",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM112",
+    "type": "Speaker",
+    "description": "12inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "843161-sm.pdf",
+        "path": "audio/843161-sm.pdf",
+        "url": "/manuals/files/audio/843161-sm.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0707",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM108",
+    "type": "Speaker",
+    "description": "8inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_amm108_LTR_enUS.pdf",
+        "path": "audio/tds_amm108_LTR_enUS.pdf",
+        "url": "/manuals/files/audio/tds_amm108_LTR_enUS.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2507-0708",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "AMM108",
+    "type": "Speaker",
+    "description": "8inch multipurpose loudspeaker",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_amm108_LTR_enUS.pdf",
+        "path": "audio/tds_amm108_LTR_enUS.pdf",
+        "url": "/manuals/files/audio/tds_amm108_LTR_enUS.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2509-1704",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10T",
+    "type": "Interface",
+    "description": "PSM1000 IEM Transmitter",
+    "building": "B1",
+    "room": "205",
+    "location": "Front Desk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2509-1705",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10T",
+    "type": "Interface",
+    "description": "PSM1000 IEM Transmitter",
+    "building": "B1",
+    "room": "205",
+    "location": "Front Desk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0401",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0402",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0403",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0405",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0406",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0407",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0408",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0409",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0410",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0411",
+    "category": "Audio",
+    "manufacturer": "Klang",
+    "model": "Kontroller",
+    "type": "",
+    "description": "IEM Mix Controller",
+    "building": "B1",
+    "room": "115",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "KLANG-kontroller-Quick Start.pdf",
+        "path": "audio/KLANG-kontroller-Quick Start.pdf",
+        "url": "/manuals/files/audio/KLANG-kontroller-Quick Start.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0601",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0602",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0603",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0604",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0605",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0606",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0607",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0608",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0609",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2510-0610",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "P10R+",
+    "type": "",
+    "description": "IEM Receiver",
+    "building": "B1",
+    "room": "134",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "PSM1000-user-guide.pdf",
+        "path": "audio/PSM1000-user-guide.pdf",
+        "url": "/manuals/files/audio/PSM1000-user-guide.pdf"
       }
     ]
   },
@@ -1821,6 +2466,46 @@
         "name": "NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf",
         "path": "lighting/NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf",
         "url": "/manuals/files/lighting/NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1601",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD Color II",
+    "type": "Lamp",
+    "description": "LED retrofit for source 4 - black housing",
+    "building": "B1",
+    "room": "",
+    "location": "FOH 2nd Pipe",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf",
+        "path": "lighting/Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf",
+        "url": "/manuals/files/lighting/Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1602",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD Color II",
+    "type": "FIxture",
+    "description": "LED retrofit for source 4 - black housing",
+    "building": "B1",
+    "room": "",
+    "location": "FOH 2nd Pipe",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf",
+        "path": "lighting/Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf",
+        "url": "/manuals/files/lighting/Source4WRD_Color_II_v3.0_InstallationandUserManual_revD.pdf"
       }
     ]
   },
@@ -3200,6 +3885,456 @@
     ]
   },
   {
+    "asset_tag": "Amp1",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp2",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp3",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp4",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp5",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp6",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp7",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX2404D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp8-Mon1-4",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "Amp9-Mon5-8",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "PSX4804D",
+    "type": "Amplifer",
+    "description": "4-Ch 4800W Class D Amp",
+    "building": "B1",
+    "room": "130",
+    "location": "Amp Rack",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "IG_PowerShareX.pdf",
+        "path": "audio/IG_PowerShareX.pdf",
+        "url": "/manuals/files/audio/IG_PowerShareX.pdf"
+      },
+      {
+        "name": "tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "path": "audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_PowerShareX_PSX1240D_PSX2404D_PSX4804D_ltr_EN.pdf"
+      },
+      {
+        "name": "faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "path": "audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf",
+        "url": "/manuals/files/audio/faq_powersharex_psx1204d_psx2404d_psx4804d.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-1",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-2",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-3",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-4",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-5",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-6",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-7",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-8",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "EM180-9",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "EM180",
+    "type": "Speaker",
+    "description": "EdgeMax EM180 loudspeaker",
+    "building": "B1",
+    "room": "111",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "EdgeMax Service Manual REV 01.pdf",
+        "path": "audio/EdgeMax Service Manual REV 01.pdf",
+        "url": "/manuals/files/audio/EdgeMax Service Manual REV 01.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "NAHU-B001",
     "category": "Network",
     "manufacturer": "Aruba",
@@ -3500,6 +4635,446 @@
     ]
   },
   {
+    "asset_tag": "SM10-1",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM10",
+    "type": "Speaker",
+    "description": "ShowMatch SM10 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM10_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM10_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM10-2",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM10",
+    "type": "Speaker",
+    "description": "ShowMatch SM10 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM10_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM10_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM10-3",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM10",
+    "type": "Speaker",
+    "description": "ShowMatch SM10 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM10_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM10_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM10-4",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM10",
+    "type": "Speaker",
+    "description": "ShowMatch SM10 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM10_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM10_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM10-5",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM10",
+    "type": "Speaker",
+    "description": "ShowMatch SM10 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM10_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM10_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM10-6",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM10",
+    "type": "Speaker",
+    "description": "ShowMatch SM10 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM10_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM10_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM10_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-1",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-2",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-3",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-4",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-5",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-6",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-7",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SM20-8",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SM20",
+    "type": "Speaker",
+    "description": "ShowMatch SM20 DeltaQ array loudspeaker",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SM20_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SM20_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SM20_ltr_EN.pdf"
+      },
+      {
+        "name": "IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "path": "audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf",
+        "url": "/manuals/files/audio/IG_ShowMatch_SM5WG55_SM20WG12.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SMS118-1",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SMS118",
+    "type": "Speaker",
+    "description": "ShowMatch SMS118 subwoofer",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SMS118-2",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SMS118",
+    "type": "Speaker",
+    "description": "ShowMatch SMS118 subwoofer",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SMS118-3",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SMS118",
+    "type": "Speaker",
+    "description": "ShowMatch SMS118 subwoofer",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SMS118-4",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SMS118",
+    "type": "Speaker",
+    "description": "ShowMatch SMS118 subwoofer",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SMS118-5",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SMS118",
+    "type": "Speaker",
+    "description": "ShowMatch SMS118 subwoofer",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "SMS118-6",
+    "category": "Audio",
+    "manufacturer": "Bose",
+    "model": "SMS118",
+    "type": "Speaker",
+    "description": "ShowMatch SMS118 subwoofer",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "path": "audio/tds_ShowMatch_SMS118_ltr_EN.pdf",
+        "url": "/manuals/files/audio/tds_ShowMatch_SMS118_ltr_EN.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "ZAAU-0005",
     "category": "Audio",
     "manufacturer": "Crest",
@@ -3685,8 +5260,13 @@
     "room": "205",
     "location": "FrontDesk",
     "in_service": "Y",
-    "manual_count": 2,
+    "manual_count": 3,
     "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      },
       {
         "name": "Shure-Update-Utility_guide_en-US.pdf",
         "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
@@ -3696,6 +5276,86 @@
         "name": "Shure_Wireless_Systems_Comparison_Chart.pdf",
         "path": "audio/Shure_Wireless_Systems_Comparison_Chart.pdf",
         "url": "/manuals/files/audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-A002",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD1-*",
+    "type": "Microphone",
+    "description": "Bodypack xmtr",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-A003",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD1-*",
+    "type": "Microphone",
+    "description": "Bodypack xmtr",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-A006",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A supercardioid",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-A007",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A supercardioid",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
       }
     ]
   },
@@ -3710,8 +5370,13 @@
     "room": "205",
     "location": "FrontDesk",
     "in_service": "Y",
-    "manual_count": 2,
+    "manual_count": 3,
     "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      },
       {
         "name": "Shure-Update-Utility_guide_en-US.pdf",
         "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
@@ -3735,8 +5400,13 @@
     "room": "205",
     "location": "FrontDesk",
     "in_service": "Y",
-    "manual_count": 2,
+    "manual_count": 3,
     "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      },
       {
         "name": "Shure-Update-Utility_guide_en-US.pdf",
         "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
@@ -3760,8 +5430,13 @@
     "room": "205",
     "location": "FrontDesk",
     "in_service": "Y",
-    "manual_count": 2,
+    "manual_count": 3,
     "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      },
       {
         "name": "Shure-Update-Utility_guide_en-US.pdf",
         "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
@@ -3771,6 +5446,306 @@
         "name": "Shure_Wireless_Systems_Comparison_Chart.pdf",
         "path": "audio/Shure_Wireless_Systems_Comparison_Chart.pdf",
         "url": "/manuals/files/audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B004",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B005",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B006",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B007",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B008",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B009",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B010",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B011",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "Disposed",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B012",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD1-*",
+    "type": "Microphone",
+    "description": "Bodypack xmtr",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B013",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD1-*",
+    "type": "Microphone",
+    "description": "Bodypack xmtr",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B014",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD1-*",
+    "type": "Microphone",
+    "description": "Bodypack xmtr",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B015",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD1-*",
+    "type": "Microphone",
+    "description": "Bodypack xmtr",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-G001",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-G002",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "20",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-G003",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD2/B87A-*",
+    "type": "Microphone",
+    "description": "Handheld xmtr SM87A",
+    "building": "B1",
+    "room": "206",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ULX-D-user-guide.pdf",
+        "path": "audio/ULX-D-user-guide.pdf",
+        "url": "/manuals/files/audio/ULX-D-user-guide.pdf"
       }
     ]
   },
@@ -4511,6 +6486,126 @@
         "name": "ETC_ColorSource_PAR_InstallManual_revB.pdf",
         "path": "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf",
         "url": "/manuals/files/lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B012",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD",
+    "type": "Fixture",
+    "description": "DMX White fixture Retrofit (White)",
+    "building": "B1",
+    "room": "east storage",
+    "location": "FoH Bar",
+    "in_service": "N",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "path": "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "url": "/manuals/files/lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B013",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD",
+    "type": "Fixture",
+    "description": "DMX White fixture Retrofit (White)",
+    "building": "B1",
+    "room": "east storage",
+    "location": "FoH Bar",
+    "in_service": "N",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "path": "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "url": "/manuals/files/lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B014",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD",
+    "type": "Fixture",
+    "description": "DMX White fixture Retrofit (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "path": "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "url": "/manuals/files/lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B015",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD",
+    "type": "Fixture",
+    "description": "DMX White fixture Retrofit (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "path": "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "url": "/manuals/files/lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B016",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD",
+    "type": "Fixture",
+    "description": "DMX White fixture Retrofit (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "path": "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "url": "/manuals/files/lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B017",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "4WRD",
+    "type": "Fixture",
+    "description": "DMX White fixture Retrofit (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "path": "lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf",
+        "url": "/manuals/files/lighting/Source4WRDII_CE_v2.0_InstallationandUserManual_revE.pdf"
       }
     ]
   },
