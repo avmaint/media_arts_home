@@ -1,5 +1,25 @@
 [
   {
+    "asset_tag": "2308-0906",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "LX",
+    "type": "Microphone",
+    "description": "Wireless xmtr/rcvr 209.000 MHz",
+    "building": "B2",
+    "room": "104",
+    "location": "Rack",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "shure_lx_specssheet.pdf",
+        "path": "audio/shure_lx_specssheet.pdf",
+        "url": "/manuals/files/audio/shure_lx_specssheet.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "2308-0912",
     "category": "Audio",
     "manufacturer": "QSC",
@@ -225,10 +245,90 @@
     ]
   },
   {
+    "asset_tag": "2310-0501",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "EchoAccess Interface",
+    "type": "Interface",
+    "description": "Bluetooth Receiver",
+    "building": "B1",
+    "room": "207",
+    "location": "Near ladder",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "ETC_EchoAccess_ConfiguringDevices_v3.0.1_revA.pdf",
+        "path": "lighting/ETC_EchoAccess_ConfiguringDevices_v3.0.1_revA.pdf",
+        "url": "/manuals/files/lighting/ETC_EchoAccess_ConfiguringDevices_v3.0.1_revA.pdf"
+      },
+      {
+        "name": "ETC_EchoAccessMobileApp_v3.0.1_UserManual_revA.pdf",
+        "path": "lighting/ETC_EchoAccessMobileApp_v3.0.1_UserManual_revA.pdf",
+        "url": "/manuals/files/lighting/ETC_EchoAccessMobileApp_v3.0.1_UserManual_revA.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-1700",
+    "category": "Audio",
+    "manufacturer": "Allen&Heath",
+    "model": "QU-24",
+    "type": "",
+    "description": "",
+    "building": "B2",
+    "room": "104",
+    "location": "Desk",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Release-Notes-Qu-firmware-V1.98.pdf",
+        "path": "audio/Release-Notes-Qu-firmware-V1.98.pdf",
+        "url": "/manuals/files/audio/Release-Notes-Qu-firmware-V1.98.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-1800",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "stage",
+    "location": "Stage Floor",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
     "asset_tag": "2404-1801",
     "category": "Lighting",
     "manufacturer": "ETC",
-    "model": "CS Spot",
+    "model": "CS Spot with 26\u00b0 lens",
     "type": "",
     "description": "",
     "building": "",
@@ -248,7 +348,7 @@
     "asset_tag": "2404-1802",
     "category": "Lighting",
     "manufacturer": "ETC",
-    "model": "CS Spot",
+    "model": "CS Spot with 26\u00b0 lens",
     "type": "",
     "description": "",
     "building": "",
@@ -261,6 +361,391 @@
         "name": "ETC_ColorSource_Spot_Datasheet_revH.pdf",
         "path": "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf",
         "url": "/manuals/files/lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-1918",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2000",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "10 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2001",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "60 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2002",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "10 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2003",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "60 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2007",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "60 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2009",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "40 degree",
+    "building": "B1",
+    "room": "202",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2009A",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "40 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2010",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "60 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2011",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "60 degree",
+    "building": "B1",
+    "room": "202",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2404-2013",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "10 degree",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
       }
     ]
   },
@@ -296,6 +781,141 @@
         "name": "grandMA3_Reading_the_Fixture_Sheet.html",
         "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
         "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2407-3000",
+    "category": "Audio",
+    "manufacturer": "Allen&Heath",
+    "model": "DM64",
+    "type": "Control",
+    "description": "Mixrack",
+    "building": "B1",
+    "room": "130",
+    "location": "Rack",
+    "in_service": "Y",
+    "manual_count": 6,
+    "manuals": [
+      {
+        "name": "dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "path": "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "url": "/manuals/files/audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
+      },
+      {
+        "name": "dLive-Release-Notes-V2.03.pdf",
+        "path": "audio/dLive-Release-Notes-V2.03.pdf",
+        "url": "/manuals/files/audio/dLive-Release-Notes-V2.03.pdf"
+      },
+      {
+        "name": "dLive-Install-white-paper.pdf",
+        "path": "audio/dLive-Install-white-paper.pdf",
+        "url": "/manuals/files/audio/dLive-Install-white-paper.pdf"
+      },
+      {
+        "name": "AH-dLive-for-IT-managers.pdf",
+        "path": "audio/AH-dLive-for-IT-managers.pdf",
+        "url": "/manuals/files/audio/AH-dLive-for-IT-managers.pdf"
+      },
+      {
+        "name": "A&H MIDI Control V2.20 Help_Iss1.pdf",
+        "path": "audio/A&H MIDI Control V2.20 Help_Iss1.pdf",
+        "url": "/manuals/files/audio/A&H MIDI Control V2.20 Help_Iss1.pdf"
+      },
+      {
+        "name": "Dante-and-Allen-Heath.pdf",
+        "path": "audio/Dante-and-Allen-Heath.pdf",
+        "url": "/manuals/files/audio/Dante-and-Allen-Heath.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2407-3001",
+    "category": "Audio",
+    "manufacturer": "Allen&Heath",
+    "model": "S5000",
+    "type": "Control",
+    "description": "Mixing Console Surface",
+    "building": "B1",
+    "room": "205",
+    "location": "Desk",
+    "in_service": "Y",
+    "manual_count": 6,
+    "manuals": [
+      {
+        "name": "dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "path": "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "url": "/manuals/files/audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
+      },
+      {
+        "name": "dLive-Release-Notes-V2.03.pdf",
+        "path": "audio/dLive-Release-Notes-V2.03.pdf",
+        "url": "/manuals/files/audio/dLive-Release-Notes-V2.03.pdf"
+      },
+      {
+        "name": "dLive-Install-white-paper.pdf",
+        "path": "audio/dLive-Install-white-paper.pdf",
+        "url": "/manuals/files/audio/dLive-Install-white-paper.pdf"
+      },
+      {
+        "name": "AH-dLive-for-IT-managers.pdf",
+        "path": "audio/AH-dLive-for-IT-managers.pdf",
+        "url": "/manuals/files/audio/AH-dLive-for-IT-managers.pdf"
+      },
+      {
+        "name": "A&H MIDI Control V2.20 Help_Iss1.pdf",
+        "path": "audio/A&H MIDI Control V2.20 Help_Iss1.pdf",
+        "url": "/manuals/files/audio/A&H MIDI Control V2.20 Help_Iss1.pdf"
+      },
+      {
+        "name": "Dante-and-Allen-Heath.pdf",
+        "path": "audio/Dante-and-Allen-Heath.pdf",
+        "url": "/manuals/files/audio/Dante-and-Allen-Heath.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2407-3002",
+    "category": "Audio",
+    "manufacturer": "Allen&Heath",
+    "model": "M-DL-Dante128",
+    "type": "Interface",
+    "description": "Dante interface 128x128",
+    "building": "B1",
+    "room": "130",
+    "location": "Rack",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "Dante-and-Allen-Heath.pdf",
+        "path": "audio/Dante-and-Allen-Heath.pdf",
+        "url": "/manuals/files/audio/Dante-and-Allen-Heath.pdf"
+      },
+      {
+        "name": "dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "path": "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "url": "/manuals/files/audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2410-1902",
+    "category": "Audio",
+    "manufacturer": "Allen&Heath",
+    "model": "DX168",
+    "type": "Interface",
+    "description": "Digital Snake head",
+    "building": "B1",
+    "room": "115",
+    "location": "Rack",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "DX-gigaACE-white-paper-1.pdf",
+        "path": "audio/DX-gigaACE-white-paper-1.pdf",
+        "url": "/manuals/files/audio/DX-gigaACE-white-paper-1.pdf"
       }
     ]
   },
@@ -585,6 +1205,71 @@
     ]
   },
   {
+    "asset_tag": "2607-2315",
+    "category": "Software",
+    "manufacturer": "BMD",
+    "model": "Desktop Video",
+    "type": "",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "CUMU-G001",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "DesktopVideoManual.pdf",
+        "path": "Projection/DesktopVideoManual.pdf",
+        "url": "/manuals/files/Projection/DesktopVideoManual.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2607-2317",
+    "category": "Software",
+    "manufacturer": "MA-Lighting",
+    "model": "grandMA3 onPC",
+    "type": "",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "2607-2320",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "path": "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "url": "/manuals/files/lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2607-2321",
+    "category": "Software",
+    "manufacturer": "Allen&Heath",
+    "model": "dLive Director",
+    "type": "",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "CUMU-E001",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "path": "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "url": "/manuals/files/audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
+      },
+      {
+        "name": "dLive-Release-Notes-V2.03.pdf",
+        "path": "audio/dLive-Release-Notes-V2.03.pdf",
+        "url": "/manuals/files/audio/dLive-Release-Notes-V2.03.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "2607-2500",
     "category": "Lighting",
     "manufacturer": "MA-Lighting",
@@ -595,8 +1280,18 @@
     "room": "202",
     "location": "RearDesk",
     "in_service": "Y",
-    "manual_count": 5,
+    "manual_count": 9,
     "manuals": [
+      {
+        "name": "2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "path": "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "url": "/manuals/files/lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      },
       {
         "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
         "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
@@ -613,259 +1308,64 @@
         "url": "/manuals/files/lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html"
       },
       {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Elation_KL_CYC_S_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Elation_KL_CYC_S_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Elation_KL_CYC_S_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Acclaim_Cylinder_One_Spectrum_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Acclaim_Cylinder_One_Spectrum_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Acclaim_Cylinder_One_Spectrum_Programmer_Reference.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2607-2502",
+    "category": "Lighting",
+    "manufacturer": "MA-Lighting",
+    "model": "grandMA3 onPC",
+    "type": "",
+    "description": "",
+    "building": "B1",
+    "room": "202",
+    "location": "2607-2501",
+    "in_service": "y",
+    "manual_count": 1,
+    "manuals": [
+      {
         "name": "2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
         "path": "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
         "url": "/manuals/files/lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
       }
     ]
   },
   {
-    "asset_tag": "2609-0001",
+    "asset_tag": "2608-2900",
     "category": "Lighting",
-    "manufacturer": "Ayrton",
-    "model": "Diablo",
-    "type": "Fixture",
-    "description": "Profile Moving Fixture",
+    "manufacturer": "MA-Lighting",
+    "model": "grandMA3 onPC DMX-Key",
+    "type": "1",
+    "description": "USBC to lighting controller",
     "building": "B1",
-    "room": "",
-    "location": "Ceiling",
-    "in_service": "N",
-    "manual_count": 4,
+    "room": "202",
+    "location": "Rack",
+    "in_service": "Y",
+    "manual_count": 1,
     "manuals": [
       {
-        "name": "Diablo_Web_EN_V231-2.pdf",
-        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
-        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
-      },
-      {
-        "name": "Diablo-DMX-Chart_V231.pdf",
-        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
-        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
-      },
-      {
-        "name": "grandMA3_Diablo_Programmer_Reference.html",
-        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0002",
-    "category": "Lighting",
-    "manufacturer": "Ayrton",
-    "model": "Diablo",
-    "type": "Fixture",
-    "description": "Profile Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Ceiling",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "Diablo_Web_EN_V231-2.pdf",
-        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
-        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
-      },
-      {
-        "name": "Diablo-DMX-Chart_V231.pdf",
-        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
-        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
-      },
-      {
-        "name": "grandMA3_Diablo_Programmer_Reference.html",
-        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0003",
-    "category": "Lighting",
-    "manufacturer": "Ayrton",
-    "model": "Diablo",
-    "type": "Fixture",
-    "description": "Profile Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Ceiling",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "Diablo_Web_EN_V231-2.pdf",
-        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
-        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
-      },
-      {
-        "name": "Diablo-DMX-Chart_V231.pdf",
-        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
-        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
-      },
-      {
-        "name": "grandMA3_Diablo_Programmer_Reference.html",
-        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0004",
-    "category": "Lighting",
-    "manufacturer": "Ayrton",
-    "model": "Diablo",
-    "type": "Fixture",
-    "description": "Profile Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Ceiling",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "Diablo_Web_EN_V231-2.pdf",
-        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
-        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
-      },
-      {
-        "name": "Diablo-DMX-Chart_V231.pdf",
-        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
-        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
-      },
-      {
-        "name": "grandMA3_Diablo_Programmer_Reference.html",
-        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0005",
-    "category": "Lighting",
-    "manufacturer": "Ayrton",
-    "model": "Diablo",
-    "type": "Fixture",
-    "description": "Profile Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Ceiling",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "Diablo_Web_EN_V231-2.pdf",
-        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
-        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
-      },
-      {
-        "name": "Diablo-DMX-Chart_V231.pdf",
-        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
-        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
-      },
-      {
-        "name": "grandMA3_Diablo_Programmer_Reference.html",
-        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0006",
-    "category": "Lighting",
-    "manufacturer": "Ayrton",
-    "model": "Diablo",
-    "type": "Fixture",
-    "description": "Profile Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Ceiling",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "Diablo_Web_EN_V231-2.pdf",
-        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
-        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
-      },
-      {
-        "name": "Diablo-DMX-Chart_V231.pdf",
-        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
-        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
-      },
-      {
-        "name": "grandMA3_Diablo_Programmer_Reference.html",
-        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0007",
-    "category": "Lighting",
-    "manufacturer": "Ayrton",
-    "model": "Diablo",
-    "type": "Fixture",
-    "description": "Profile Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Ceiling",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "Diablo_Web_EN_V231-2.pdf",
-        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
-        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
-      },
-      {
-        "name": "Diablo-DMX-Chart_V231.pdf",
-        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
-        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
-      },
-      {
-        "name": "grandMA3_Diablo_Programmer_Reference.html",
-        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+        "name": "2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "path": "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "url": "/manuals/files/lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
       }
     ]
   },
@@ -975,181 +1475,6 @@
     ]
   },
   {
-    "asset_tag": "2609-0011",
-    "category": "Lighting",
-    "manufacturer": "Acme",
-    "model": "Tornado",
-    "type": "Fixture",
-    "description": "Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Over Stage",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "TORNADO User Manual F Version.pdf",
-        "path": "lighting/TORNADO User Manual F Version.pdf",
-        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
-      },
-      {
-        "name": "TORNADO DMX CHART.pdf",
-        "path": "lighting/TORNADO DMX CHART.pdf",
-        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
-      },
-      {
-        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0012",
-    "category": "Lighting",
-    "manufacturer": "Acme",
-    "model": "Tornado",
-    "type": "Fixture",
-    "description": "Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Over Stage",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "TORNADO User Manual F Version.pdf",
-        "path": "lighting/TORNADO User Manual F Version.pdf",
-        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
-      },
-      {
-        "name": "TORNADO DMX CHART.pdf",
-        "path": "lighting/TORNADO DMX CHART.pdf",
-        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
-      },
-      {
-        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0013",
-    "category": "Lighting",
-    "manufacturer": "Acme",
-    "model": "Tornado",
-    "type": "Fixture",
-    "description": "Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Over Stage",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "TORNADO User Manual F Version.pdf",
-        "path": "lighting/TORNADO User Manual F Version.pdf",
-        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
-      },
-      {
-        "name": "TORNADO DMX CHART.pdf",
-        "path": "lighting/TORNADO DMX CHART.pdf",
-        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
-      },
-      {
-        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0014",
-    "category": "Lighting",
-    "manufacturer": "Acme",
-    "model": "Tornado",
-    "type": "Fixture",
-    "description": "Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Over Stage",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "TORNADO User Manual F Version.pdf",
-        "path": "lighting/TORNADO User Manual F Version.pdf",
-        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
-      },
-      {
-        "name": "TORNADO DMX CHART.pdf",
-        "path": "lighting/TORNADO DMX CHART.pdf",
-        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
-      },
-      {
-        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
-    "asset_tag": "2609-0015",
-    "category": "Lighting",
-    "manufacturer": "Acme",
-    "model": "Tornado",
-    "type": "Fixture",
-    "description": "Moving Fixture",
-    "building": "B1",
-    "room": "",
-    "location": "Over Stage",
-    "in_service": "N",
-    "manual_count": 4,
-    "manuals": [
-      {
-        "name": "TORNADO User Manual F Version.pdf",
-        "path": "lighting/TORNADO User Manual F Version.pdf",
-        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
-      },
-      {
-        "name": "TORNADO DMX CHART.pdf",
-        "path": "lighting/TORNADO DMX CHART.pdf",
-        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
-      },
-      {
-        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
-        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-      },
-      {
-        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
-        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
-        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-      }
-    ]
-  },
-  {
     "asset_tag": "2609-0016",
     "category": "Lighting",
     "manufacturer": "Elation",
@@ -1216,6 +1541,1656 @@
         "name": "grandMA3_Reading_the_Fixture_Sheet.html",
         "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
         "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2609-2501",
+    "category": "Lighting",
+    "manufacturer": "Ayrton",
+    "model": "AY011340 Diablo S",
+    "type": "Fixture",
+    "description": "Moving Fixture 300W LED Profile",
+    "building": "B1",
+    "room": "",
+    "location": "Ceiling",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Diablo_Web_EN_V231-2.pdf",
+        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
+        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
+      },
+      {
+        "name": "Diablo-DMX-Chart_V231.pdf",
+        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
+        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
+      },
+      {
+        "name": "grandMA3_Diablo_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2609-2502",
+    "category": "Lighting",
+    "manufacturer": "Ayrton",
+    "model": "AY011340 Diablo S",
+    "type": "Fixture",
+    "description": "Moving Fixture 300W LED Profile",
+    "building": "B1",
+    "room": "",
+    "location": "Ceiling",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Diablo_Web_EN_V231-2.pdf",
+        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
+        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
+      },
+      {
+        "name": "Diablo-DMX-Chart_V231.pdf",
+        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
+        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
+      },
+      {
+        "name": "grandMA3_Diablo_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2609-2503",
+    "category": "Lighting",
+    "manufacturer": "Ayrton",
+    "model": "AY011340 Diablo S",
+    "type": "Fixture",
+    "description": "Moving Fixture 300W LED Profile",
+    "building": "B1",
+    "room": "",
+    "location": "Ceiling",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Diablo_Web_EN_V231-2.pdf",
+        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
+        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
+      },
+      {
+        "name": "Diablo-DMX-Chart_V231.pdf",
+        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
+        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
+      },
+      {
+        "name": "grandMA3_Diablo_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2609-2504",
+    "category": "Lighting",
+    "manufacturer": "Ayrton",
+    "model": "AY011340 Diablo S",
+    "type": "Fixture",
+    "description": "Moving Fixture 300W LED Profile",
+    "building": "B1",
+    "room": "",
+    "location": "Ceiling",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Diablo_Web_EN_V231-2.pdf",
+        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
+        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
+      },
+      {
+        "name": "Diablo-DMX-Chart_V231.pdf",
+        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
+        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
+      },
+      {
+        "name": "grandMA3_Diablo_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2609-2505",
+    "category": "Lighting",
+    "manufacturer": "Ayrton",
+    "model": "AY011340 Diablo S",
+    "type": "Fixture",
+    "description": "Moving Fixture 300W LED Profile",
+    "building": "B1",
+    "room": "",
+    "location": "Ceiling",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Diablo_Web_EN_V231-2.pdf",
+        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
+        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
+      },
+      {
+        "name": "Diablo-DMX-Chart_V231.pdf",
+        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
+        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
+      },
+      {
+        "name": "grandMA3_Diablo_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2609-2506",
+    "category": "Lighting",
+    "manufacturer": "Ayrton",
+    "model": "AY011340 Diablo S",
+    "type": "Fixture",
+    "description": "Moving Fixture 300W LED Profile",
+    "building": "B1",
+    "room": "",
+    "location": "Ceiling",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Diablo_Web_EN_V231-2.pdf",
+        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
+        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
+      },
+      {
+        "name": "Diablo-DMX-Chart_V231.pdf",
+        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
+        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
+      },
+      {
+        "name": "grandMA3_Diablo_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2609-2507",
+    "category": "Lighting",
+    "manufacturer": "Ayrton",
+    "model": "AY011340 Diablo S",
+    "type": "Fixture",
+    "description": "Moving Fixture 300W LED Profile",
+    "building": "B1",
+    "room": "",
+    "location": "Ceiling",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Diablo_Web_EN_V231-2.pdf",
+        "path": "lighting/Diablo_Web_EN_V231-2.pdf",
+        "url": "/manuals/files/lighting/Diablo_Web_EN_V231-2.pdf"
+      },
+      {
+        "name": "Diablo-DMX-Chart_V231.pdf",
+        "path": "lighting/Diablo-DMX-Chart_V231.pdf",
+        "url": "/manuals/files/lighting/Diablo-DMX-Chart_V231.pdf"
+      },
+      {
+        "name": "grandMA3_Diablo_Programmer_Reference.html",
+        "path": "lighting/grandMA3_Diablo_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_Diablo_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2610-0200",
+    "category": "Lighting",
+    "manufacturer": "Elation",
+    "model": "Netron EP2 - NRE034",
+    "type": "Interface",
+    "description": "Netron EP2 - 2 universe sACN DMX gateway",
+    "building": "B1",
+    "room": "stage",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "NETRON_EP2_USER_GUIDE.pdf",
+        "path": "lighting/NETRON_EP2_USER_GUIDE.pdf",
+        "url": "/manuals/files/lighting/NETRON_EP2_USER_GUIDE.pdf"
+      },
+      {
+        "name": "NETRON_EP2___INSTALLATION_GUIDE__07_18_2022_.pdf",
+        "path": "lighting/NETRON_EP2___INSTALLATION_GUIDE__07_18_2022_.pdf",
+        "url": "/manuals/files/lighting/NETRON_EP2___INSTALLATION_GUIDE__07_18_2022_.pdf"
+      },
+      {
+        "name": "NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf",
+        "path": "lighting/NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf",
+        "url": "/manuals/files/lighting/NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1700",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1701",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1702",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1703",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1704",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1705",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1706",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1707",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1708",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1709",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1710",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1711",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1712",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1713",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1714",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1715",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1716",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1717",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1718",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1719",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1720",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1721",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1722",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1723",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1724",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1725",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1726",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1727",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1728",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1729",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1730",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1800",
+    "category": "Lighting",
+    "manufacturer": "Ketra",
+    "model": "S38",
+    "type": "Lamp",
+    "description": "",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "Ketra_S38_Specification_Sheet.pdf",
+        "path": "lighting/Ketra_S38_Specification_Sheet.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Specification_Sheet.pdf"
+      },
+      {
+        "name": "Ketra_S38_Installation_Guide.pdf",
+        "path": "lighting/Ketra_S38_Installation_Guide.pdf",
+        "url": "/manuals/files/lighting/Ketra_S38_Installation_Guide.pdf"
+      },
+      {
+        "name": "Ketra_System_Overview_v36.pdf",
+        "path": "lighting/Ketra_System_Overview_v36.pdf",
+        "url": "/manuals/files/lighting/Ketra_System_Overview_v36.pdf"
+      },
+      {
+        "name": "Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "path": "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf",
+        "url": "/manuals/files/lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1901",
+    "category": "Lighting",
+    "manufacturer": "Acme",
+    "model": "TB 5 IP INT",
+    "type": "Fixture",
+    "description": "Five-head moving LED wash/beam bar",
+    "building": "B1",
+    "room": "",
+    "location": "Over Stage",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "TORNADO User Manual F Version.pdf",
+        "path": "lighting/TORNADO User Manual F Version.pdf",
+        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
+      },
+      {
+        "name": "TORNADO DMX CHART.pdf",
+        "path": "lighting/TORNADO DMX CHART.pdf",
+        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
+      },
+      {
+        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1902",
+    "category": "Lighting",
+    "manufacturer": "Acme",
+    "model": "TB 5 IP INT",
+    "type": "Fixture",
+    "description": "Moving Fixture",
+    "building": "B1",
+    "room": "",
+    "location": "Over Stage",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "TORNADO User Manual F Version.pdf",
+        "path": "lighting/TORNADO User Manual F Version.pdf",
+        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
+      },
+      {
+        "name": "TORNADO DMX CHART.pdf",
+        "path": "lighting/TORNADO DMX CHART.pdf",
+        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
+      },
+      {
+        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1903",
+    "category": "Lighting",
+    "manufacturer": "Acme",
+    "model": "TB 5 IP INT",
+    "type": "Fixture",
+    "description": "Moving Fixture",
+    "building": "B1",
+    "room": "",
+    "location": "Over Stage",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "TORNADO User Manual F Version.pdf",
+        "path": "lighting/TORNADO User Manual F Version.pdf",
+        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
+      },
+      {
+        "name": "TORNADO DMX CHART.pdf",
+        "path": "lighting/TORNADO DMX CHART.pdf",
+        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
+      },
+      {
+        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1904",
+    "category": "Lighting",
+    "manufacturer": "Acme",
+    "model": "TB 5 IP INT",
+    "type": "Fixture",
+    "description": "Moving Fixture",
+    "building": "B1",
+    "room": "",
+    "location": "Over Stage",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "TORNADO User Manual F Version.pdf",
+        "path": "lighting/TORNADO User Manual F Version.pdf",
+        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
+      },
+      {
+        "name": "TORNADO DMX CHART.pdf",
+        "path": "lighting/TORNADO DMX CHART.pdf",
+        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
+      },
+      {
+        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2611-1905",
+    "category": "Lighting",
+    "manufacturer": "Acme",
+    "model": "TB 5 IP INT",
+    "type": "Fixture",
+    "description": "Moving Fixture",
+    "building": "B1",
+    "room": "",
+    "location": "Over Stage",
+    "in_service": "N",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "TORNADO User Manual F Version.pdf",
+        "path": "lighting/TORNADO User Manual F Version.pdf",
+        "url": "/manuals/files/lighting/TORNADO User Manual F Version.pdf"
+      },
+      {
+        "name": "TORNADO DMX CHART.pdf",
+        "path": "lighting/TORNADO DMX CHART.pdf",
+        "url": "/manuals/files/lighting/TORNADO DMX CHART.pdf"
+      },
+      {
+        "name": "grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2612-0201",
+    "category": "Lighting",
+    "manufacturer": "Eacam",
+    "model": "Wireless DMX512 Xmtr",
+    "type": "Interface",
+    "description": "Wireless DMX Transmitter",
+    "building": "",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "2612-0201_2612-0202.pdf",
+        "path": "lighting/2612-0201_2612-0202.pdf",
+        "url": "/manuals/files/lighting/2612-0201_2612-0202.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2612-0202",
+    "category": "Lighting",
+    "manufacturer": "Eacom",
+    "model": "Wireless DMX512 Rcvr",
+    "type": "Interface",
+    "description": "Wireless DMX Receiver",
+    "building": "",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "2612-0201_2612-0202.pdf",
+        "path": "lighting/2612-0201_2612-0202.pdf",
+        "url": "/manuals/files/lighting/2612-0201_2612-0202.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2612-0301",
+    "category": "Lighting",
+    "manufacturer": "Ultratec",
+    "model": "CLF-2460 Radiance Hazer",
+    "type": "FIxture",
+    "description": "110V Hazer",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Radiance-Haze-Manual-2020.pdf",
+        "path": "lighting/Radiance-Haze-Manual-2020.pdf",
+        "url": "/manuals/files/lighting/Radiance-Haze-Manual-2020.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "2612-0302",
+    "category": "Lighting",
+    "manufacturer": "Ultratec",
+    "model": "CLF-2809 Versa Fan",
+    "type": "FIxture",
+    "description": "110V Fan",
+    "building": "B1",
+    "room": "",
+    "location": "",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "Versa-Fan-Versa-Fan-DMX-Manual-2020.pdf",
+        "path": "lighting/Versa-Fan-Versa-Fan-DMX-Manual-2020.pdf",
+        "url": "/manuals/files/lighting/Versa-Fan-Versa-Fan-DMX-Manual-2020.pdf"
       }
     ]
   },
@@ -1695,6 +3670,106 @@
     ]
   },
   {
+    "asset_tag": "ZAMU-A001",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD4Q-G",
+    "type": "Microphone",
+    "description": "Quad channel digital wireless receiver",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "Shure-Update-Utility_guide_en-US.pdf",
+        "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
+        "url": "/manuals/files/audio/Shure-Update-Utility_guide_en-US.pdf"
+      },
+      {
+        "name": "Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "path": "audio/Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "url": "/manuals/files/audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B001",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD4Q-G",
+    "type": "Microphone",
+    "description": "Quad channel digital wireless receiver",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "Shure-Update-Utility_guide_en-US.pdf",
+        "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
+        "url": "/manuals/files/audio/Shure-Update-Utility_guide_en-US.pdf"
+      },
+      {
+        "name": "Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "path": "audio/Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "url": "/manuals/files/audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B002",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD4Q-G",
+    "type": "Microphone",
+    "description": "Quad channel digital wireless receiver",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "Shure-Update-Utility_guide_en-US.pdf",
+        "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
+        "url": "/manuals/files/audio/Shure-Update-Utility_guide_en-US.pdf"
+      },
+      {
+        "name": "Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "path": "audio/Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "url": "/manuals/files/audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZAMU-B003",
+    "category": "Audio",
+    "manufacturer": "Shure",
+    "model": "ULXD4Q-G",
+    "type": "Microphone",
+    "description": "Quad channel digital wireless receiver",
+    "building": "B1",
+    "room": "205",
+    "location": "FrontDesk",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "Shure-Update-Utility_guide_en-US.pdf",
+        "path": "audio/Shure-Update-Utility_guide_en-US.pdf",
+        "url": "/manuals/files/audio/Shure-Update-Utility_guide_en-US.pdf"
+      },
+      {
+        "name": "Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "path": "audio/Shure_Wireless_Systems_Comparison_Chart.pdf",
+        "url": "/manuals/files/audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "ZAPU-0001",
     "category": "Audio",
     "manufacturer": "Tascam",
@@ -1935,7 +4010,7 @@
     "room": "",
     "location": "",
     "in_service": "N",
-    "manual_count": 2,
+    "manual_count": 6,
     "manuals": [
       {
         "name": "ETC_ColorSourceAVConsole_v2.6.0_UserManual_RevA.pdf",
@@ -1946,6 +4021,26 @@
         "name": "ETC_ColorSourceAV_Setup_Guide_RevB.pdf",
         "path": "lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf",
         "url": "/manuals/files/lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_Consoles_Datasheet_revC.pdf",
+        "path": "lighting/ETC_ColorSource_Consoles_Datasheet_revC.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Consoles_Datasheet_revC.pdf"
+      },
+      {
+        "name": "ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf",
+        "path": "lighting/ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf"
+      },
+      {
+        "name": "ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf",
+        "path": "lighting/ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf"
+      },
+      {
+        "name": "CS-CSAV Workbook v3.1A.pdf",
+        "path": "lighting/CS-CSAV Workbook v3.1A.pdf",
+        "url": "/manuals/files/lighting/CS-CSAV Workbook v3.1A.pdf"
       }
     ]
   },
@@ -1960,12 +4055,17 @@
     "room": "111",
     "location": "SouthEast",
     "in_service": "Y",
-    "manual_count": 1,
+    "manual_count": 2,
     "manuals": [
       {
         "name": "ETC_Echo_InspireStation_v3.1_ProgrammingGuide_revA.pdf",
         "path": "lighting/ETC_Echo_InspireStation_v3.1_ProgrammingGuide_revA.pdf",
         "url": "/manuals/files/lighting/ETC_Echo_InspireStation_v3.1_ProgrammingGuide_revA.pdf"
+      },
+      {
+        "name": "ETC_Echo_Station_v3.1.0_RelNote_revA.pdf",
+        "path": "lighting/ETC_Echo_Station_v3.1.0_RelNote_revA.pdf",
+        "url": "/manuals/files/lighting/ETC_Echo_Station_v3.1.0_RelNote_revA.pdf"
       }
     ]
   },
@@ -1980,7 +4080,7 @@
     "room": "206",
     "location": "RearDesk",
     "in_service": "N",
-    "manual_count": 2,
+    "manual_count": 6,
     "manuals": [
       {
         "name": "ETC_ColorSourceAVConsole_v2.6.0_UserManual_RevA.pdf",
@@ -1991,6 +4091,26 @@
         "name": "ETC_ColorSourceAV_Setup_Guide_RevB.pdf",
         "path": "lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf",
         "url": "/manuals/files/lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_Consoles_Datasheet_revC.pdf",
+        "path": "lighting/ETC_ColorSource_Consoles_Datasheet_revC.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Consoles_Datasheet_revC.pdf"
+      },
+      {
+        "name": "ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf",
+        "path": "lighting/ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf"
+      },
+      {
+        "name": "ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf",
+        "path": "lighting/ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf"
+      },
+      {
+        "name": "CS-CSAV Workbook v3.1A.pdf",
+        "path": "lighting/CS-CSAV Workbook v3.1A.pdf",
+        "url": "/manuals/files/lighting/CS-CSAV Workbook v3.1A.pdf"
       }
     ]
   },
@@ -2270,7 +4390,7 @@
     ]
   },
   {
-    "asset_tag": "ZLLU-B008-A011",
+    "asset_tag": "ZLLU-B008",
     "category": "Lighting",
     "manufacturer": "ETC",
     "model": "ColorSource Par",
@@ -2300,7 +4420,97 @@
     ]
   },
   {
-    "asset_tag": "ZLLU-B018-A024",
+    "asset_tag": "ZLLU-B009",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Par",
+    "type": "Fixture",
+    "description": "DMX RGB fixtures (White)",
+    "building": "B1",
+    "room": "115",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "ETC_colorsourceparguide.pdf",
+        "path": "lighting/ETC_colorsourceparguide.pdf",
+        "url": "/manuals/files/lighting/ETC_colorsourceparguide.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_Par_Datasheet_revF.pdf",
+        "path": "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Par_Datasheet_revF.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_PAR_InstallManual_revB.pdf",
+        "path": "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B010",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Par",
+    "type": "Fixture",
+    "description": "DMX RGB fixtures (White)",
+    "building": "B1",
+    "room": "115",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "ETC_colorsourceparguide.pdf",
+        "path": "lighting/ETC_colorsourceparguide.pdf",
+        "url": "/manuals/files/lighting/ETC_colorsourceparguide.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_Par_Datasheet_revF.pdf",
+        "path": "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Par_Datasheet_revF.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_PAR_InstallManual_revB.pdf",
+        "path": "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B011",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Par",
+    "type": "Fixture",
+    "description": "DMX RGB fixtures (White)",
+    "building": "B1",
+    "room": "115",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 3,
+    "manuals": [
+      {
+        "name": "ETC_colorsourceparguide.pdf",
+        "path": "lighting/ETC_colorsourceparguide.pdf",
+        "url": "/manuals/files/lighting/ETC_colorsourceparguide.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_Par_Datasheet_revF.pdf",
+        "path": "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Par_Datasheet_revF.pdf"
+      },
+      {
+        "name": "ETC_ColorSource_PAR_InstallManual_revB.pdf",
+        "path": "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B018",
     "category": "Lighting",
     "manufacturer": "ETC",
     "model": "ColorSource Spot",
@@ -2320,7 +4530,127 @@
     ]
   },
   {
-    "asset_tag": "ZLLU-B029-B042",
+    "asset_tag": "ZLLU-B019",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Spot",
+    "type": "Fixture",
+    "description": "DMX RGB Leko fixtures (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "path": "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B020",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Spot",
+    "type": "Fixture",
+    "description": "DMX RGB Leko fixtures (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "path": "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B021",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Spot",
+    "type": "Fixture",
+    "description": "DMX RGB Leko fixtures (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "path": "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B022",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Spot",
+    "type": "Fixture",
+    "description": "DMX RGB Leko fixtures (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "path": "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B023",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Spot",
+    "type": "Fixture",
+    "description": "DMX RGB Leko fixtures (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "path": "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B024",
+    "category": "Lighting",
+    "manufacturer": "ETC",
+    "model": "ColorSource Spot",
+    "type": "Fixture",
+    "description": "DMX RGB Leko fixtures (White)",
+    "building": "B1",
+    "room": "111",
+    "location": "FoH Bar",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "path": "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf",
+        "url": "/manuals/files/lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B029",
     "category": "Lighting",
     "manufacturer": "ADJ",
     "model": "ultrahex bar 12",
@@ -2355,7 +4685,567 @@
     ]
   },
   {
-    "asset_tag": "ZLLU-B043-B046",
+    "asset_tag": "ZLLU-B030",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B031",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B032",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B033",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B034",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B035",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B036",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B037",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B038",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B039",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B040",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B041",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B042",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar",
+    "building": "B1",
+    "room": "111",
+    "location": "Ceiling",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B043",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar SPARES",
+    "building": "B1",
+    "room": "130",
+    "location": "Floor",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B044",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar SPARES",
+    "building": "B1",
+    "room": "130",
+    "location": "Floor",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B045",
+    "category": "Lighting",
+    "manufacturer": "ADJ",
+    "model": "ultrahex bar 12",
+    "type": "Fixture",
+    "description": "DMX RGBAWUV Lightbar SPARES",
+    "building": "B1",
+    "room": "130",
+    "location": "Floor",
+    "in_service": "Y",
+    "manual_count": 4,
+    "manuals": [
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
+      },
+      {
+        "name": "ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "path": "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+        "url": "/manuals/files/lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
+      },
+      {
+        "name": "grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "path": "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+        "url": "/manuals/files/lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
+      },
+      {
+        "name": "grandMA3_Reading_the_Fixture_Sheet.html",
+        "path": "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+        "url": "/manuals/files/lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZLLU-B046",
     "category": "Lighting",
     "manufacturer": "ADJ",
     "model": "ultrahex bar 12",
@@ -2533,7 +5423,7 @@
     "asset_tag": "ZLLU-B053",
     "category": "Lighting",
     "manufacturer": "ETC",
-    "model": "ColorSource Spot",
+    "model": "ColorSource Spot with 19\u00b0 lens",
     "type": "Fixture",
     "description": "DMX RGB Leko fixtures (White)",
     "building": "B1",
@@ -2553,7 +5443,7 @@
     "asset_tag": "ZLLU-B054",
     "category": "Lighting",
     "manufacturer": "ETC",
-    "model": "ColorSource Spot",
+    "model": "ColorSource Spot with 19\u00b0 lens",
     "type": "Fixture",
     "description": "DMX RGB Leko fixtures (White)",
     "building": "B1",
@@ -2660,6 +5550,56 @@
     ]
   },
   {
+    "asset_tag": "ZVIU-0001",
+    "category": "Video",
+    "manufacturer": "Digi",
+    "model": "One SP",
+    "type": "Interface",
+    "description": "IP to Serial converter",
+    "building": "Disposed",
+    "room": "Disposed",
+    "location": "Disposed",
+    "in_service": "N",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "DigiOneSP Qucikstart 90000266_c1.pdf",
+        "path": "Projection/DigiOneSP Qucikstart 90000266_c1.pdf",
+        "url": "/manuals/files/Projection/DigiOneSP Qucikstart 90000266_c1.pdf"
+      },
+      {
+        "name": "DIgiOne SP 92000326_D.pdf",
+        "path": "Projection/DIgiOne SP 92000326_D.pdf",
+        "url": "/manuals/files/Projection/DIgiOne SP 92000326_D.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZVIU-0002",
+    "category": "Video",
+    "manufacturer": "Digi",
+    "model": "One SP",
+    "type": "Interface",
+    "description": "IP to Serial converter",
+    "building": "Disposed",
+    "room": "Disposed",
+    "location": "Disposed",
+    "in_service": "N",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "DigiOneSP Qucikstart 90000266_c1.pdf",
+        "path": "Projection/DigiOneSP Qucikstart 90000266_c1.pdf",
+        "url": "/manuals/files/Projection/DigiOneSP Qucikstart 90000266_c1.pdf"
+      },
+      {
+        "name": "DIgiOne SP 92000326_D.pdf",
+        "path": "Projection/DIgiOne SP 92000326_D.pdf",
+        "url": "/manuals/files/Projection/DIgiOne SP 92000326_D.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "ZVIU-A003",
     "category": "Video",
     "manufacturer": "Kramer",
@@ -2676,6 +5616,46 @@
         "name": "Kramer_vp-426.pdf",
         "path": "Projection/Kramer_vp-426.pdf",
         "url": "/manuals/files/Projection/Kramer_vp-426.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZVIU-A007",
+    "category": "Video",
+    "manufacturer": "BMD",
+    "model": "Intensity Shuttle USB",
+    "type": "Interface",
+    "description": "Video Capture Device",
+    "building": "B1",
+    "room": "202",
+    "location": "Cabinet",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "DesktopVideoManual.pdf",
+        "path": "Projection/DesktopVideoManual.pdf",
+        "url": "/manuals/files/Projection/DesktopVideoManual.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZVIU-E004",
+    "category": "Video",
+    "manufacturer": "BMD",
+    "model": "DeckLink Quad 2",
+    "type": "Interface",
+    "description": "DeckLink",
+    "building": "B1",
+    "room": "206",
+    "location": "ZVIU-E005",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "DesktopVideoManual.pdf",
+        "path": "Projection/DesktopVideoManual.pdf",
+        "url": "/manuals/files/Projection/DesktopVideoManual.pdf"
       }
     ]
   },
@@ -2725,6 +5705,31 @@
     ]
   },
   {
+    "asset_tag": "ZVKU-A003",
+    "category": "Video",
+    "manufacturer": "BMD",
+    "model": "ATEM Television Pro HD",
+    "type": "Control",
+    "description": "Video Mixer",
+    "building": "B1",
+    "room": "206",
+    "location": "RearDesk",
+    "in_service": "N",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "BMD_ATEM_Switchers_Manual.pdf",
+        "path": "Video_Recording/BMD_ATEM_Switchers_Manual.pdf",
+        "url": "/manuals/files/Video_Recording/BMD_ATEM_Switchers_Manual.pdf"
+      },
+      {
+        "name": "BMD_atem-television-studio-pro-hd-techspecs.pdf",
+        "path": "Video_Recording/BMD_atem-television-studio-pro-hd-techspecs.pdf",
+        "url": "/manuals/files/Video_Recording/BMD_atem-television-studio-pro-hd-techspecs.pdf"
+      }
+    ]
+  },
+  {
     "asset_tag": "ZVKU-A004",
     "category": "Video",
     "manufacturer": "Sony",
@@ -2741,6 +5746,56 @@
         "name": "Sony_RMIP10_Manual.pdf",
         "path": "Video_Recording/Sony_RMIP10_Manual.pdf",
         "url": "/manuals/files/Video_Recording/Sony_RMIP10_Manual.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZVRU-A001",
+    "category": "Video",
+    "manufacturer": "BMD",
+    "model": "Hyperdeck Studio Mini",
+    "type": "Recorder",
+    "description": "SD Video Recorder",
+    "building": "B1",
+    "room": "206",
+    "location": "RearDesk",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "BMD_HyperDeck_Manual.pdf",
+        "path": "Video_Recording/BMD_HyperDeck_Manual.pdf",
+        "url": "/manuals/files/Video_Recording/BMD_HyperDeck_Manual.pdf"
+      },
+      {
+        "name": "BMD_hyperdeck-studio-mini-techspecs.pdf",
+        "path": "Video_Recording/BMD_hyperdeck-studio-mini-techspecs.pdf",
+        "url": "/manuals/files/Video_Recording/BMD_hyperdeck-studio-mini-techspecs.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "ZVRU-A002",
+    "category": "Video",
+    "manufacturer": "BMD",
+    "model": "Hyperdeck Studio Mini",
+    "type": "Recorder",
+    "description": "SD Video Recorder",
+    "building": "B1",
+    "room": "206",
+    "location": "RearDesk",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "BMD_HyperDeck_Manual.pdf",
+        "path": "Video_Recording/BMD_HyperDeck_Manual.pdf",
+        "url": "/manuals/files/Video_Recording/BMD_HyperDeck_Manual.pdf"
+      },
+      {
+        "name": "BMD_hyperdeck-studio-mini-techspecs.pdf",
+        "path": "Video_Recording/BMD_hyperdeck-studio-mini-techspecs.pdf",
+        "url": "/manuals/files/Video_Recording/BMD_hyperdeck-studio-mini-techspecs.pdf"
       }
     ]
   },
@@ -2845,7 +5900,7 @@
     "room": "132",
     "location": "CameraBox",
     "in_service": "Y",
-    "manual_count": 2,
+    "manual_count": 3,
     "manuals": [
       {
         "name": "sony_z150.pdf",
@@ -2856,6 +5911,51 @@
         "name": "sony_z150 1237494480021.pdf",
         "path": "Video_Recording/sony_z150 1237494480021.pdf",
         "url": "/manuals/files/Video_Recording/sony_z150 1237494480021.pdf"
+      },
+      {
+        "name": "45868031M.pdf",
+        "path": "Video_Recording/45868031M.pdf",
+        "url": "/manuals/files/Video_Recording/45868031M.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "demoma3",
+    "category": "Lighting",
+    "manufacturer": "MA-Lighting",
+    "model": "Grandma3 Compact XT",
+    "type": "Control",
+    "description": "",
+    "building": "B1",
+    "room": "202",
+    "location": "RearDesk",
+    "in_service": "N",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "path": "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+        "url": "/manuals/files/lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "na790",
+    "category": "Audio",
+    "manufacturer": "Allen&Heath",
+    "model": "M-DL-ULTRAFX",
+    "type": "Processor",
+    "description": "Ultra FX Card",
+    "building": "B1",
+    "room": "130",
+    "location": "Rack",
+    "in_service": "Y",
+    "manual_count": 1,
+    "manuals": [
+      {
+        "name": "dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "path": "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+        "url": "/manuals/files/audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
       }
     ]
   },
@@ -2876,6 +5976,31 @@
         "name": "Yamaha_EMX5000E.pdf",
         "path": "audio/Yamaha_EMX5000E.pdf",
         "url": "/manuals/files/audio/Yamaha_EMX5000E.pdf"
+      }
+    ]
+  },
+  {
+    "asset_tag": "notag446",
+    "category": "Video",
+    "manufacturer": "Dalite",
+    "model": "Da-Snap HD",
+    "type": "Screen",
+    "description": "Video Projector Screen",
+    "building": "B1",
+    "room": "115",
+    "location": "Stage",
+    "in_service": "Y",
+    "manual_count": 2,
+    "manuals": [
+      {
+        "name": "Da-Snap-Instructions.pdf",
+        "path": "Projection/Da-Snap-Instructions.pdf",
+        "url": "/manuals/files/Projection/Da-Snap-Instructions.pdf"
+      },
+      {
+        "name": "Da-Snap-SD.pdf",
+        "path": "Projection/Da-Snap-SD.pdf",
+        "url": "/manuals/files/Projection/Da-Snap-SD.pdf"
       }
     ]
   }

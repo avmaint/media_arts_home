@@ -1,33 +1,587 @@
 {
-  "2308-0912": ["audio/QSC_amp_usa_legacyseries_specs.pdf"],
-
-  "2310-0211": ["lighting/ADJ_dp-415r.pdf"],
-  "2310-0213": ["lighting/ADJ_dp-415r.pdf"],
+  "2308-0906": [
+    "audio/shure_lx_specssheet.pdf"
+  ],
+  "2308-0912": [
+    "audio/QSC_amp_usa_legacyseries_specs.pdf"
+  ],
+  "2309-3001": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2309-3002": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2309-3003": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2309-3004": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2310-0211": [
+    "lighting/ADJ_dp-415r.pdf"
+  ],
+  "2310-0213": [
+    "lighting/ADJ_dp-415r.pdf"
+  ],
   "2310-0220": [
     "lighting/ETC_Echo_DMXSceneController_InstallationGuide_revB.pdf",
     "lighting/ETC_Echo_DMXSceneController_v2.1.0_RelNote_revA.pdf"
   ],
-  "2404-1801": ["lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"],
-  "2404-1802": ["lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"],
-
-  "2602-2509": ["audio/AKG_c418.pdf"],
-  "2602-2510": ["audio/AKG_c418.pdf"],
-  "2604-0105": ["audio/AKG_c418.pdf"],
-  "NAHU-B001": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B002": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B003": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B004": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B005": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B006": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B007": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B008": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-B009": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NAHU-H001": ["Network/HP_Aruba_DS_AP310Series.pdf"],
-  "NSCU-A001": ["Network/cisco-sg250.pdf"],
-  "NSCU-A002": ["Network/cisco-sg250.pdf"],
-  "NSCU-A003": ["Network/cisco-sg250.pdf"],
-  "NSCU-A004": ["Network/cisco-sg250.pdf"],
-  "NSCU-A005": ["Network/cisco-sg250.pdf"],
+  "2310-0501": [
+    "lighting/ETC_EchoAccess_ConfiguringDevices_v3.0.1_revA.pdf",
+    "lighting/ETC_EchoAccessMobileApp_v3.0.1_UserManual_revA.pdf"
+  ],
+  "2404-1700": [
+    "audio/Release-Notes-Qu-firmware-V1.98.pdf"
+  ],
+  "2404-1800": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2404-1801": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "2404-1802": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "2404-1918": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2000": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2001": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2002": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2003": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2007": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2009": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2009A": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2010": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2011": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2013": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2404-2400": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2407-3000": [
+    "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+    "audio/dLive-Release-Notes-V2.03.pdf",
+    "audio/dLive-Install-white-paper.pdf",
+    "audio/AH-dLive-for-IT-managers.pdf",
+    "audio/A&H MIDI Control V2.20 Help_Iss1.pdf",
+    "audio/Dante-and-Allen-Heath.pdf"
+  ],
+  "2407-3001": [
+    "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+    "audio/dLive-Release-Notes-V2.03.pdf",
+    "audio/dLive-Install-white-paper.pdf",
+    "audio/AH-dLive-for-IT-managers.pdf",
+    "audio/A&H MIDI Control V2.20 Help_Iss1.pdf",
+    "audio/Dante-and-Allen-Heath.pdf"
+  ],
+  "2407-3002": [
+    "audio/Dante-and-Allen-Heath.pdf",
+    "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
+  ],
+  "2410-1902": [
+    "audio/DX-gigaACE-white-paper-1.pdf"
+  ],
+  "2507-0700": [
+    "Video_Recording/Videohub12GInstallation.pdf",
+    "Video_Recording/VideohubEthernetProtocol.pdf"
+  ],
+  "2601-2800": [
+    "Video_Recording/ATEM_Constellation_Switchers_Manual.pdf"
+  ],
+  "2602-1201": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2602-1202": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2602-1203": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2602-2509": [
+    "audio/AKG_c418.pdf"
+  ],
+  "2602-2510": [
+    "audio/AKG_c418.pdf"
+  ],
+  "2604-0105": [
+    "audio/AKG_c418.pdf"
+  ],
+  "2604-2401": [
+    "Projection/VPL-FHZ85_help.pdf",
+    "Projection/VPL-FHZ85_setup.pdf"
+  ],
+  "2604-2402": [
+    "Projection/VPL-FHZ85_help.pdf",
+    "Projection/VPL-FHZ85_setup.pdf"
+  ],
+  "2604-2403": [
+    "Projection/VPL-FHZ85_help.pdf",
+    "Projection/VPL-FHZ85_setup.pdf"
+  ],
+  "2607-2315": [
+    "Projection/DesktopVideoManual.pdf"
+  ],
+  "2607-2317": [
+    "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
+  ],
+  "2607-2321": [
+    "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf",
+    "audio/dLive-Release-Notes-V2.03.pdf"
+  ],
+  "2607-2500": [
+    "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+    "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html",
+    "lighting/grandMA3_Elation_KL_CYC_S_Programmer_Reference.html",
+    "lighting/grandMA3_Acclaim_Cylinder_One_Spectrum_Programmer_Reference.html"
+  ],
+  "2607-2502": [
+    "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
+  ],
+  "2608-2900": [
+    "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
+  ],
+  "2609-0008": [
+    "lighting/portman-p2-evo-dmx-chart.pdf",
+    "lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+    "lighting/portman-p2-user-manual.pdf"
+  ],
+  "2609-0009": [
+    "lighting/portman-p2-evo-dmx-chart.pdf",
+    "lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+    "lighting/portman-p2-user-manual.pdf"
+  ],
+  "2609-0010": [
+    "lighting/portman-p2-evo-dmx-chart.pdf",
+    "lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+    "lighting/portman-p2-user-manual.pdf"
+  ],
+  "2609-0016": [
+    "lighting/elation_kl_cyc_s_-_user_manual_1.pdf",
+    "lighting/elation_kl_cyc_s_-_dmx_traits.pdf",
+    "lighting/grandMA3_Elation_KL_CYC_S_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-0017": [
+    "lighting/elation_kl_cyc_s_-_user_manual_1.pdf",
+    "lighting/elation_kl_cyc_s_-_dmx_traits.pdf",
+    "lighting/grandMA3_Elation_KL_CYC_S_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-2501": [
+    "lighting/Diablo_Web_EN_V231-2.pdf",
+    "lighting/Diablo-DMX-Chart_V231.pdf",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-2502": [
+    "lighting/Diablo_Web_EN_V231-2.pdf",
+    "lighting/Diablo-DMX-Chart_V231.pdf",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-2503": [
+    "lighting/Diablo_Web_EN_V231-2.pdf",
+    "lighting/Diablo-DMX-Chart_V231.pdf",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-2504": [
+    "lighting/Diablo_Web_EN_V231-2.pdf",
+    "lighting/Diablo-DMX-Chart_V231.pdf",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-2505": [
+    "lighting/Diablo_Web_EN_V231-2.pdf",
+    "lighting/Diablo-DMX-Chart_V231.pdf",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-2506": [
+    "lighting/Diablo_Web_EN_V231-2.pdf",
+    "lighting/Diablo-DMX-Chart_V231.pdf",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2609-2507": [
+    "lighting/Diablo_Web_EN_V231-2.pdf",
+    "lighting/Diablo-DMX-Chart_V231.pdf",
+    "lighting/grandMA3_Diablo_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2610-0200": [
+    "lighting/NETRON_EP2_USER_GUIDE.pdf",
+    "lighting/NETRON_EP2___INSTALLATION_GUIDE__07_18_2022_.pdf",
+    "lighting/NETRON_EP2___SPEC_SHEET__07_18_2022_.pdf"
+  ],
+  "2611-1700": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1701": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1702": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1703": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1704": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1705": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1706": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1707": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1708": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1709": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1710": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1711": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1712": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1713": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1714": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1715": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1716": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1717": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1718": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1719": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1720": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1721": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1722": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1723": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1724": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1725": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1726": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1727": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1728": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1729": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1730": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1800": [
+    "lighting/Ketra_S38_Specification_Sheet.pdf",
+    "lighting/Ketra_S38_Installation_Guide.pdf",
+    "lighting/Ketra_System_Overview_v36.pdf",
+    "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
+  ],
+  "2611-1901": [
+    "lighting/TORNADO User Manual F Version.pdf",
+    "lighting/TORNADO DMX CHART.pdf",
+    "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2611-1902": [
+    "lighting/TORNADO User Manual F Version.pdf",
+    "lighting/TORNADO DMX CHART.pdf",
+    "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2611-1903": [
+    "lighting/TORNADO User Manual F Version.pdf",
+    "lighting/TORNADO DMX CHART.pdf",
+    "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2611-1904": [
+    "lighting/TORNADO User Manual F Version.pdf",
+    "lighting/TORNADO DMX CHART.pdf",
+    "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2611-1905": [
+    "lighting/TORNADO User Manual F Version.pdf",
+    "lighting/TORNADO DMX CHART.pdf",
+    "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "2612-0201": [
+    "lighting/2612-0201_2612-0202.pdf"
+  ],
+  "2612-0202": [
+    "lighting/2612-0201_2612-0202.pdf"
+  ],
+  "2612-0301": [
+    "lighting/Radiance-Haze-Manual-2020.pdf"
+  ],
+  "2612-0302": [
+    "lighting/Versa-Fan-Versa-Fan-DMX-Manual-2020.pdf"
+  ],
+  "NAHU-B001": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B002": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B003": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B004": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B005": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B006": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B007": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B008": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-B009": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NAHU-H001": [
+    "Network/HP_Aruba_DS_AP310Series.pdf"
+  ],
+  "NSCU-A001": [
+    "Network/cisco-sg250.pdf"
+  ],
+  "NSCU-A002": [
+    "Network/cisco-sg250.pdf"
+  ],
+  "NSCU-A003": [
+    "Network/cisco-sg250.pdf"
+  ],
+  "NSCU-A004": [
+    "Network/cisco-sg250.pdf"
+  ],
+  "NSCU-A005": [
+    "Network/cisco-sg250.pdf"
+  ],
   "ZAAU-0005": [
     "audio/Crest Audio CKS Series Owner's Manual [Page 12]  ManualsLib.pdf"
   ],
@@ -55,8 +609,28 @@
     "audio/Yamaha_m7cl_quick_guide_part1_en.pdf",
     "audio/Yamaha_m7cl_frm_upgrade_en.pdf"
   ],
-  "ZAPU-0001": ["audio/Tascam_CD-01UPRO.pdf"],
-  "ZLIP-0001": ["lighting/DMXKing_ultraDMX RDM Pro User Manual (EN).pdf"],
+  "ZAMU-A001": [
+    "audio/Shure-Update-Utility_guide_en-US.pdf",
+    "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+  ],
+  "ZAMU-B001": [
+    "audio/Shure-Update-Utility_guide_en-US.pdf",
+    "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+  ],
+  "ZAMU-B002": [
+    "audio/Shure-Update-Utility_guide_en-US.pdf",
+    "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+  ],
+  "ZAMU-B003": [
+    "audio/Shure-Update-Utility_guide_en-US.pdf",
+    "audio/Shure_Wireless_Systems_Comparison_Chart.pdf"
+  ],
+  "ZAPU-0001": [
+    "audio/Tascam_CD-01UPRO.pdf"
+  ],
+  "ZLIP-0001": [
+    "lighting/DMXKing_ultraDMX RDM Pro User Manual (EN).pdf"
+  ],
   "ZLIU-A002": [
     "lighting/Ketra_System_Overview_v36.pdf",
     "lighting/Ketra_DMX_Control_Support_with_Ketra.pdf"
@@ -85,17 +659,28 @@
     "lighting/Ketra_N3_Specification_Sheet.pdf",
     "lighting/Ketra_N3_Wiring_Diagrams.pdf"
   ],
-  "ZLKU-0001": ["lighting/ETC_Express125_M.pdf"],
+  "ZLKU-0001": [
+    "lighting/ETC_Express125_M.pdf"
+  ],
   "ZLKU-B001": [
     "lighting/ETC_ColorSourceAVConsole_v2.6.0_UserManual_RevA.pdf",
-    "lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf"
+    "lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf",
+    "lighting/ETC_ColorSource_Consoles_Datasheet_revC.pdf",
+    "lighting/ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf",
+    "lighting/ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf",
+    "lighting/CS-CSAV Workbook v3.1A.pdf"
   ],
   "ZLKU-B002": [
-    "lighting/ETC_Echo_InspireStation_v3.1_ProgrammingGuide_revA.pdf"
+    "lighting/ETC_Echo_InspireStation_v3.1_ProgrammingGuide_revA.pdf",
+    "lighting/ETC_Echo_Station_v3.1.0_RelNote_revA.pdf"
   ],
   "ZLKU-C001": [
     "lighting/ETC_ColorSourceAVConsole_v2.6.0_UserManual_RevA.pdf",
-    "lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf"
+    "lighting/ETC_ColorSourceAV_Setup_Guide_RevB.pdf",
+    "lighting/ETC_ColorSource_Consoles_Datasheet_revC.pdf",
+    "lighting/ETC_ColorSourceConsole_v1.0.2_HelpSystem_RevA.pdf",
+    "lighting/ETC_ColorSourceEdit_QuickGuide_v1.0.1_RevA.pdf",
+    "lighting/CS-CSAV Workbook v3.1A.pdf"
   ],
   "ZLLU-A001-A030": [
     "lighting/Ketra_S38_Specification_Sheet.pdf",
@@ -143,15 +728,185 @@
     "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
     "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
   ],
-  "ZLLU-B008-A011": [
+  "ZLLU-B008": [
     "lighting/ETC_colorsourceparguide.pdf",
     "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
     "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
   ],
-  "ZLLU-B018-A024": ["lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"],
-
-  "ZLLU-B053": ["lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"],
-  "ZLLU-B054": ["lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"],
+  "ZLLU-B009": [
+    "lighting/ETC_colorsourceparguide.pdf",
+    "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
+    "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+  ],
+  "ZLLU-B010": [
+    "lighting/ETC_colorsourceparguide.pdf",
+    "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
+    "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+  ],
+  "ZLLU-B011": [
+    "lighting/ETC_colorsourceparguide.pdf",
+    "lighting/ETC_ColorSource_Par_Datasheet_revF.pdf",
+    "lighting/ETC_ColorSource_PAR_InstallManual_revB.pdf"
+  ],
+  "ZLLU-B018": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B019": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B020": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B021": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B022": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B023": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B024": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B029": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B030": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B031": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B032": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B033": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B034": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B035": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B036": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B037": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B038": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B039": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B040": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B041": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B042": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B043": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B044": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B045": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B046": [
+    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf",
+    "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B047": [
+    "lighting/adj_ultra_hex_bar_6_lo.pdf",
+    "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B048": [
+    "lighting/adj_ultra_hex_bar_6_lo.pdf",
+    "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B049": [
+    "lighting/adj_ultra_hex_bar_6_lo.pdf",
+    "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B050": [
+    "lighting/adj_ultra_hex_bar_6_lo.pdf",
+    "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf",
+    "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  ],
+  "ZLLU-B053": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
+  "ZLLU-B054": [
+    "lighting/ETC_ColorSource_Spot_Datasheet_revH.pdf"
+  ],
   "ZVCU-A001": [
     "Video_Recording/Sony_SRG-360SHE.pdf",
     "Video_Recording/Sony_SRG360SHE-Operating_Instructions-June-2016.pdf",
@@ -167,210 +922,81 @@
     "Video_Recording/Sony_SRG360SHE-Operating_Instructions-June-2016.pdf",
     "Video_Recording/Sony_SRG360SHE-Technical-manual.pdf"
   ],
-  "ZVIU-A003": ["Projection/Kramer_vp-426.pdf"],
+  "ZVIU-0001": [
+    "Projection/DigiOneSP Qucikstart 90000266_c1.pdf",
+    "Projection/DIgiOne SP 92000326_D.pdf"
+  ],
+  "ZVIU-0002": [
+    "Projection/DigiOneSP Qucikstart 90000266_c1.pdf",
+    "Projection/DIgiOne SP 92000326_D.pdf"
+  ],
+  "ZVIU-A003": [
+    "Projection/Kramer_vp-426.pdf"
+  ],
+  "ZVIU-A007": [
+    "Projection/DesktopVideoManual.pdf"
+  ],
+  "ZVIU-E004": [
+    "Projection/DesktopVideoManual.pdf"
+  ],
   "ZVKU-A001": [
     "Projection/Kramer_vs88dt.pdf",
     "Projection/Kramer_vs-88dt_rev_5.pdf"
   ],
-  "ZVKU-A002": ["Projection/Datapath_Fx4_User_Guide.pdf"],
-  "ZVKU-A004": ["Video_Recording/Sony_RMIP10_Manual.pdf"],
+  "ZVKU-A002": [
+    "Projection/Datapath_Fx4_User_Guide.pdf"
+  ],
+  "ZVKU-A003": [
+    "Video_Recording/BMD_ATEM_Switchers_Manual.pdf",
+    "Video_Recording/BMD_atem-television-studio-pro-hd-techspecs.pdf"
+  ],
+  "ZVKU-A004": [
+    "Video_Recording/Sony_RMIP10_Manual.pdf"
+  ],
+  "ZVRU-A001": [
+    "Video_Recording/BMD_HyperDeck_Manual.pdf",
+    "Video_Recording/BMD_hyperdeck-studio-mini-techspecs.pdf"
+  ],
+  "ZVRU-A002": [
+    "Video_Recording/BMD_HyperDeck_Manual.pdf",
+    "Video_Recording/BMD_hyperdeck-studio-mini-techspecs.pdf"
+  ],
   "ZVVU-0001": [
     "Projection/Hitachi-CP-WU5505-full.pdf",
     "Projection/Hitachi-CP-WU5500-owners-manual.pdf",
     "Projection/Hitachi-CP-WU5500-network-guide.pdf"
   ],
-  "ZVVU-A001": ["Projection/sony_vpl-fh65.pdf"],
-  "ZVVU-A002": ["Projection/sony_vpl-fh65.pdf"],
-  "ZVVU-A003": ["Projection/sony_vpl-fh65.pdf"],
+  "ZVVU-A001": [
+    "Projection/sony_vpl-fh65.pdf"
+  ],
+  "ZVVU-A002": [
+    "Projection/sony_vpl-fh65.pdf"
+  ],
+  "ZVVU-A003": [
+    "Projection/sony_vpl-fh65.pdf"
+  ],
   "ZVVU-C001": [
     "Video_Recording/sony_z150.pdf",
-    "Video_Recording/sony_z150 1237494480021.pdf"
+    "Video_Recording/sony_z150 1237494480021.pdf",
+    "Video_Recording/45868031M.pdf"
   ],
-  "notag402": ["audio/Yamaha_EMX5000E.pdf"],
-  "2604-2401": ["Projection/VPL-FHZ85_help.pdf"
-    , "Projection/VPL-FHZ85_setup.pdf"],
-  "2604-2402": ["Projection/VPL-FHZ85_help.pdf"
-    , "Projection/VPL-FHZ85_setup.pdf"],
-  "2604-2403": ["Projection/VPL-FHZ85_help.pdf"
-    , "Projection/VPL-FHZ85_setup.pdf"],
-  "2601-2800": ["Video_Recording/ATEM_Constellation_Switchers_Manual.pdf"],
-  "2507-0700": [
-    "Video_Recording/Videohub12GInstallation.pdf"
-    , "Video_Recording/VideohubEthernetProtocol.pdf"]
-
-, "2609-0008": ["lighting/portman-p2-evo-dmx-chart.pdf"
-  ,"lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  , "lighting/portman-p2-user-manual.pdf"]
-, "2609-0009": ["lighting/portman-p2-evo-dmx-chart.pdf"
-  ,"lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  , "lighting/portman-p2-user-manual.pdf"]
-, "2609-0010": ["lighting/portman-p2-evo-dmx-chart.pdf"
-  ,"lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  , "lighting/portman-p2-user-manual.pdf"]
-
-, "2609-0011": [
-    "lighting/TORNADO User Manual F Version.pdf"
-  , "lighting/TORNADO DMX CHART.pdf"
-  , "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0012": [
-    "lighting/TORNADO User Manual F Version.pdf"
-  , "lighting/TORNADO DMX CHART.pdf"
-  , "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0013": [
-    "lighting/TORNADO User Manual F Version.pdf"
-  , "lighting/TORNADO DMX CHART.pdf"
-  , "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0014": [
-    "lighting/TORNADO User Manual F Version.pdf"
-  , "lighting/TORNADO DMX CHART.pdf"
-  , "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0015": [
-    "lighting/TORNADO User Manual F Version.pdf"
-  , "lighting/TORNADO DMX CHART.pdf"
-  , "lighting/grandMA3_ACME_Tornado_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-
-, "2609-0016": [
-    "lighting/elation_kl_cyc_s_-_user_manual_1.pdf"
-  , "lighting/elation_kl_cyc_s_-_dmx_traits.pdf"
-  , "lighting/grandMA3_Elation_KL_CYC_S_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
+  "demoma3": [
+    "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf"
+  ],
+  "na790": [
+    "audio/dLive-Firmware-Reference-Guide-V2.0-ISS-3.pdf"
+  ],
+  "notag402": [
+    "audio/Yamaha_EMX5000E.pdf"
+  ],
+  "notag446": [
+    "Projection/Da-Snap-Instructions.pdf",
+    "Projection/Da-Snap-SD.pdf"
+  ],
+  "xxxx-xxxx": [
+    "lighting/Cylinder_One_Spectrum_-_Specs_-_July_2026.pdf",
+    "lighting/grandMA3_Acclaim_Cylinder_One_Spectrum_Programmer_Reference.html",
+    "lighting/grandMA3_Reading_the_Fixture_Sheet.html",
+    "lighting/Cylinder_One_Spectrum_guide_v3-0b_86ed0d1a-a434-4de1-9ed1-32495ab39454.pdf"
   ]
-, "2609-0017": [
-    "lighting/elation_kl_cyc_s_-_user_manual_1.pdf"
-  , "lighting/elation_kl_cyc_s_-_dmx_traits.pdf"
-  , "lighting/grandMA3_Elation_KL_CYC_S_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-
-, "2609-0001": [
-    "lighting/Diablo_Web_EN_V231-2.pdf"
-  , "lighting/Diablo-DMX-Chart_V231.pdf"
-  ,"lighting/grandMA3_Diablo_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0002": [
-    "lighting/Diablo_Web_EN_V231-2.pdf"
-  , "lighting/Diablo-DMX-Chart_V231.pdf"
-  ,"lighting/grandMA3_Diablo_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0003": [
-    "lighting/Diablo_Web_EN_V231-2.pdf"
-  , "lighting/Diablo-DMX-Chart_V231.pdf"
-  ,"lighting/grandMA3_Diablo_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0004": [
-  "lighting/Diablo_Web_EN_V231-2.pdf"
-  , "lighting/Diablo-DMX-Chart_V231.pdf"
-  ,"lighting/grandMA3_Diablo_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0005": ["lighting/Diablo_Web_EN_V231-2.pdf"
-  , "lighting/Diablo-DMX-Chart_V231.pdf"
-  ,"lighting/grandMA3_Diablo_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0006": [
-  "lighting/Diablo_Web_EN_V231-2.pdf"
-  , "lighting/Diablo-DMX-Chart_V231.pdf"
-  ,"lighting/grandMA3_Diablo_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2609-0007": [
-  "lighting/Diablo_Web_EN_V231-2.pdf"
-  , "lighting/Diablo-DMX-Chart_V231.pdf"
-  ,"lighting/grandMA3_Diablo_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-
-, "ZLLU-B029-B042":["lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "ZLLU-B043-B046":["lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "2602-1202":["lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "2602-1201":["lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "2404-2400":["lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "2602-1203":["lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "ZLLU-B047": [
-    "lighting/adj_ultra_hex_bar_6_lo.pdf"
-  , "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "ZLLU-B048": [
-    "lighting/adj_ultra_hex_bar_6_lo.pdf"
-  , "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "ZLLU-B049": [
-    "lighting/adj_ultra_hex_bar_6_lo.pdf"
-  , "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "ZLLU-B050": [
-    "lighting/adj_ultra_hex_bar_6_lo.pdf"
-  , "lighting/adj_ultra_hex_bar_6_dmx_traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_6_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"]
-, "2309-3001":["lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "2309-3002":[
-    "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "2309-3003":[
-  "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-, "2309-3004":[
-  "lighting/ADJ_Ultra_Hex_Bar_12_User_Manual.pdf"
-  , "lighting/ADJ_Ultra_Hex_Bar_12_DMX_Traits.pdf"
-  , "lighting/grandMA3_ADJ_Ultra_Hex_Bar_12_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  ]
-
-, "2607-2500": ["lighting/grandMA3_ACME_Tornado_Programmer_Reference.html",
-                "lighting/grandMA3_Diablo_Programmer_Reference.html",
-                "lighting/grandMA3_Portman_P2_EVO_Programmer_Reference.html",
-                "lighting/2026-05-22_grandMA3_User_Manual_PDF_v2.4.2.2-1.pdf",
-                "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-                ]
-
-, "xxxx-xxxx": [
-  "lighting/Cylinder_One_Spectrum_-_Specs_-_July_2026.pdf"
-  , "lighting/grandMA3_Acclaim_Cylinder_One_Spectrum_Programmer_Reference.html"
-  , "lighting/grandMA3_Reading_the_Fixture_Sheet.html"
-  , "lighting/Cylinder_One_Spectrum_guide_v3-0b_86ed0d1a-a434-4de1-9ed1-32495ab39454.pdf"
-  ]
-
 }
