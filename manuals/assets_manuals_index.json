@@ -280,8 +280,13 @@
     "room": "104",
     "location": "Desk",
     "in_service": "Y",
-    "manual_count": 1,
+    "manual_count": 2,
     "manuals": [
+      {
+        "name": "Qu-Mixer-Reference-Guide-AP9372_10.pdf",
+        "path": "audio/Qu-Mixer-Reference-Guide-AP9372_10.pdf",
+        "url": "/manuals/files/audio/Qu-Mixer-Reference-Guide-AP9372_10.pdf"
+      },
       {
         "name": "Release-Notes-Qu-firmware-V1.98.pdf",
         "path": "audio/Release-Notes-Qu-firmware-V1.98.pdf",
